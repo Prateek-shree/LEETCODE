@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/Prateek-shree/LEETCODE/tree/master/0168-excel-sheet-column-title) |
+| [0319-bulb-switcher](https://github.com/Prateek-shree/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Prateek-shree/LEETCODE/tree/master/0342-power-of-four) |
 | [0593-valid-square](https://github.com/Prateek-shree/LEETCODE/tree/master/0593-valid-square) |
 | [0633-sum-of-square-numbers](https://github.com/Prateek-shree/LEETCODE/tree/master/0633-sum-of-square-numbers) |
@@ -449,4 +450,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Prateek-shree/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Prateek-shree/LEETCODE/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Prateek-shree/LEETCODE/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Prateek-shree/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
